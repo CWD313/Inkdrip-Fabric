@@ -1,0 +1,46 @@
+{
+  "name": "Inkdrip Fabrics Jaipur",
+  "short_name": "Inkdrip",
+  "description": "Wholesale Cotton Fabrics &  from Jaipur. Cotton 60×60, 40×40, Flex, Slub. MOQ 70m. Since 2014.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F5F0E8",
+  "theme_color": "#F5F0E8",
+  "orientation": "portrait-primary",
+  "lang": "en-IN",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "assets/logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["shopping", "business"],
+  "screenshots": [],
+  "related_applications": [],
+  "prefer_related_applications": false,
+  "shortcuts": [
+    {
+      "name": "Send Enquiry",
+      "short_name": "Enquiry",
+      "description": "Send a wholesale fabric enquiry",
+      "url": "/#enquiry",
+      "icons": [{"src": "assets/logo.png", "sizes": "96x96"}]
+    },
+    {
+      "name": "Our Fabrics",
+      "short_name": "Fabrics",
+      "description": "View our cotton fabric range",
+      "url": "/#products",
+      "icons": [{"src": "assets/logo.png", "sizes": "96x96"}]
+    }
+  ]
+}

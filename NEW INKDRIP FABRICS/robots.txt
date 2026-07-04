@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://inkdrip.pages.dev/sitemap.xml
